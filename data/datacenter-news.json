@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-11-30T00:19:20.840Z",
+  "updated_at": "2026-11-30T13:44:15.375Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
@@ -8,6 +8,13 @@
       "source": "Nidaros",
       "published_at": "2026-11-29T16:03:31.000Z",
       "summary": "Leangen, Strindheim | Planlegger enormt datasenter i bydelen – nekter å avsløre prislappen &nbsp;&nbsp; Nidaros"
+    },
+    {
+      "title": "Datasenter-nestor: Norske datasentre kan bli liggende for langt fra folk (+)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2hCVEt6NzBUYlhLYnZlcm8zbnVYd0NoUzlna0FxQ09QX1JmTncxRGF4SEJHQ3VWSEp0M01SaXV0ejZWOEt6TWJjaElyNmp5dTNMUXZNWFMwa1FuMWNpUURORjg1NTdTeDBscXliMTk1YzFpSWxRX0gxQ2I2dFpkNDdXcko4ejFvV19iZ1VUbktEclZib0VVZnJwVzB1VUNVWGxJVWpLWkMwbFFQTkptWTNETQ?oc=5",
+      "source": "Europower",
+      "published_at": "2026-11-26T10:13:16.000Z",
+      "summary": "Datasenter-nestor: Norske datasentre kan bli liggende for langt fra folk (+) &nbsp;&nbsp; Europower"
     },
     {
       "title": "NHH-professor skeptisk til datasenter-grep",
