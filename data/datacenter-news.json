@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-07T08:32:34.497Z",
+  "updated_at": "2026-12-07T22:54:31.407Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
-    {
-      "title": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTm8yZUVaVGQ0Q0RhR3Z5cGk4ckZDNHRfVktYOXludVJvQ1VpRjdvTTdaTkZwNTFua3otT1JkcERKS3o1VXhzZXBnN0V0NXBOTndtU3cwMnlHaTN5VTByWXkwb3hGRDFlZ2RYNm4xNjBraWZSeHJkemRnaGZfLWE3M2RtVGg1aU1qX1YyYU1lZjVfam5PS0ZBZWUtWjFEOXpzRlE5eDlzQmNQNEdlYS1xVVpkT3FlUDVNbEE?oc=5",
-      "source": "NRK",
-      "published_at": "2026-12-04T09:44:49.000Z",
-      "summary": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte &nbsp;&nbsp; NRK"
-    },
     {
       "title": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft",
       "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDZlX0t6Vk53WDNKZ0wzcGdmSVl1V0M3dUk2YjNnakV0V21FRFFjd1NOVGg4YUxvWjBXRWl1elNoem9ZTTRzbExNQVZpQlhDZk1wZndTVjB5T2NJYWp0YnJocWsybkJtNDhfVUhxbnNBd1NLbUdsajhCWDFpYi1VUVAzMTFMcHltaUhfWDkwemZkZ0FQLU9CU2NWSHBZRGVIWFE2WG9IRllqQkZrdk93NlZWcjk3VGpDUGZDYWYyYVJhM0E?oc=5",
       "source": "innherred.no",
       "published_at": "2026-12-04T00:30:00.000Z",
       "summary": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft &nbsp;&nbsp; innherred.no"
+    },
+    {
+      "title": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTm8yZUVaVGQ0Q0RhR3Z5cGk4ckZDNHRfVktYOXludVJvQ1VpRjdvTTdaTkZwNTFua3otT1JkcERKS3o1VXhzZXBnN0V0NXBOTndtU3cwMnlHaTN5VTByWXkwb3hGRDFlZ2RYNm4xNjBraWZSeHJkemRnaGZfLWE3M2RtVGg1aU1qX1YyYU1lZjVfam5PS0ZBZWUtWjFEOXpzRlE5eDlzQmNQNEdlYS1xVVpkT3FlUDVNbEE?oc=5",
+      "source": "NRK",
+      "published_at": "2026-12-04T09:44:49.000Z",
+      "summary": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte &nbsp;&nbsp; NRK"
     },
     {
       "title": "Flertall på Stortinget for datasenter-forlik",
@@ -29,13 +29,6 @@
       "source": "Dagens Næringsliv",
       "published_at": "2026-11-18T08:00:00.000Z",
       "summary": "Store tap for Nscales norske datasenter &nbsp;&nbsp; Dagens Næringsliv"
-    },
-    {
-      "title": "Skatteetaten leier datasenter av skattemigranter",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDaTRSY2lxUm5jMWgtdHk1b0JDN00tSldTWjd2dUN3a3YwX0ZRWmhoWnpReGdjU0tveTJCLU5QZEJBVUowTU12VVJ5YTNNMWluUjFEa2Y0cHcydUJOVlItcTM5dkRhdFJ5?oc=5",
-      "source": "TechWatch",
-      "published_at": "2026-12-01T08:51:54.000Z",
-      "summary": "Skatteetaten leier datasenter av skattemigranter &nbsp;&nbsp; TechWatch"
     },
     {
       "title": "Nesten all datasenter-verdiskapning i Norge er utenlandsk eid. Samtidig varsler NVE betydelig høyere strømpriser.",
@@ -66,11 +59,11 @@
       "summary": "Norsk datasenter-eier i Nvidia-bråk (+) &nbsp;&nbsp; Dagens Næringsliv"
     },
     {
-      "title": "Full datasenter-stopp? Forbruket skal dobles i pauseperioden",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDdMRzVibXVRbXUzQWtLdkxOaldmeDV5NHplaVdoMlF6UzdjdFNVYzRld01hT014TlhUMDhlQTBYRHdUc1lxQ3VReTdBc3RVUWFqT2pHNjRvcGpzQjFKcUZ3bHdEN0J1YjVTdlo3bkx6UXNHM0RwN3o1Yzh4UTF6MnNRWnYzVW9vd0dJN0hFQnpkWXg5eDNsVzVua0pzOTZid1BUdlFVY3BLaUU5WGc?oc=5",
-      "source": "Nettavisen",
-      "published_at": "2026-11-20T08:00:00.000Z",
-      "summary": "Full datasenter-stopp? Forbruket skal dobles i pauseperioden &nbsp;&nbsp; Nettavisen"
+      "title": "Skatteetaten leier datasenter av skattemigranter",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBDaTRSY2lxUm5jMWgtdHk1b0JDN00tSldTWjd2dUN3a3YwX0ZRWmhoWnpReGdjU0tveTJCLU5QZEJBVUowTU12VVJ5YTNNMWluUjFEa2Y0cHcydUJOVlItcTM5dkRhdFJ5?oc=5",
+      "source": "TechWatch",
+      "published_at": "2026-12-01T08:51:54.000Z",
+      "summary": "Skatteetaten leier datasenter av skattemigranter &nbsp;&nbsp; TechWatch"
     },
     {
       "title": "NHH-professor skeptisk til datasenter-grep",
@@ -80,11 +73,18 @@
       "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
     },
     {
-      "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
-      "source": "digi.no",
-      "published_at": "2026-12-01T04:00:27.000Z",
-      "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
+      "title": "Datasenter-nestor: Norske datasentre kan bli liggende for langt fra folk (+)",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2hCVEt6NzBUYlhLYnZlcm8zbnVYd0NoUzlna0FxQ09QX1JmTncxRGF4SEJHQ3VWSEp0M01SaXV0ejZWOEt6TWJjaElyNmp5dTNMUXZNWFMwa1FuMWNpUURORjg1NTdTeDBscXliMTk1YzFpSWxRX0gxQ2I2dFpkNDdXcko4ejFvV19iZ1VUbktEclZib0VVZnJwVzB1VUNVWGxJVWpLWkMwbFFQTkptWTNETQ?oc=5",
+      "source": "Europower",
+      "published_at": "2026-11-26T10:13:16.000Z",
+      "summary": "Datasenter-nestor: Norske datasentre kan bli liggende for langt fra folk (+) &nbsp;&nbsp; Europower"
+    },
+    {
+      "title": "Full datasenter-stopp? Forbruket skal dobles i pauseperioden",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPMDdMRzVibXVRbXUzQWtLdkxOaldmeDV5NHplaVdoMlF6UzdjdFNVYzRld01hT014TlhUMDhlQTBYRHdUc1lxQ3VReTdBc3RVUWFqT2pHNjRvcGpzQjFKcUZ3bHdEN0J1YjVTdlo3bkx6UXNHM0RwN3o1Yzh4UTF6MnNRWnYzVW9vd0dJN0hFQnpkWXg5eDNsVzVua0pzOTZid1BUdlFVY3BLaUU5WGc?oc=5",
+      "source": "Nettavisen",
+      "published_at": "2026-11-20T08:00:00.000Z",
+      "summary": "Full datasenter-stopp? Forbruket skal dobles i pauseperioden &nbsp;&nbsp; Nettavisen"
     }
   ]
 }
