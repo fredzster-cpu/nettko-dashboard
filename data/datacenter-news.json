@@ -1,13 +1,20 @@
 {
-  "updated_at": "2026-12-17T01:47:09.498Z",
+  "updated_at": "2026-12-17T09:54:18.823Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
-      "title": "Debatt, Datasenter | Tech-selskapene må følge norsk lov",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wT1hQd3FNbnpMX2NZRW1zYjdlTnVXdzBwRWVRTXlGeUVGanU3bTZQd1NxODgxUEhtVUdFQ3RnTk56aWREcDBIRUpRQkNHQk5jY2RMbTYtamlpTTNxbDM5UjQtZTA4bkgtNWJkeWU1eU5rY1ZR?oc=5",
-      "source": "Sarpsborg Arbeiderblad",
-      "published_at": "2026-12-10T19:07:41.000Z",
-      "summary": "Debatt, Datasenter | Tech-selskapene må følge norsk lov &nbsp;&nbsp; Sarpsborg Arbeiderblad"
+      "title": "Ny konferanse med fokus på datasenter i Norge: - Samler industrien, investorene og politikerne - Vil gjøre datasentre til en vekstmotor for Norge",
+      "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaENvMFktcFRaemoweWpTVEVFS3VUaTVEZmgtSzZ2cDdJTkx6ZTE4VEZFZVZEQ1VlbG9zMjRfNklSaFkxazgxZzdLRFN0TmhySjF0a1BsTldwbUEtWHVwY0NscEVqNkZ5eEhoU3ppNmV6SU5tY0I1Ujg4X25yZ2RpNmxfbUZiak85UWVvbVViYWpwTzh5T2xNQkU3dnJrakVxT1BpbVV3WjhQMy1kdV9DQXFEZ0tBMzNicW1aTDhoS0RsS3BhMUdEOURIamp3ZlVjcUowY3lJLVZ6SFdWcWp3RTJ4YnUzRXdZaVc3cVV0VmQ1ZlVIZ1JOZUN2c21tUUdTY2ZuX0pJUHE3X2w3UV9YZ3NGRXNpYXpNdVRiRXhTRWNjYWV4dzV6ZTBXNWNkVW53bk8za1Q0eWhfc3hxZ1lybWtn?oc=5",
+      "source": "NTB Kommunikasjon",
+      "published_at": "2026-12-17T09:10:57.000Z",
+      "summary": "Samler industrien, investorene og politikerne - Vil gjøre datasentre til en vekstmotor for Norge &nbsp;&nbsp; NTB Kommunikasjon"
+    },
+    {
+      "title": "Datasenter-forliket er en start",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUJfLUQ5MDFnY2ZpNGVWcUpsV0YydWNlS09iZGE1Mmc3OWZNVFU0Q0kyUHd3dGpzZEpfR3JtWFBGTGlJMDltQWxiX2RfbWx2NTRIR0EwTzRwX3BTUTcyTjRxcEZvc29SdzlqZE8zR1c2cEl1Tk9FY3lTRy1JcnotaUk1RFNDTkV6R2Faam1GNTF5ZnBoN2VKdkFsMk5GYXRQ?oc=5",
+      "source": "Nationen",
+      "published_at": "2026-12-06T08:00:00.000Z",
+      "summary": "Datasenter-forliket er en start &nbsp;&nbsp; Nationen"
     },
     {
       "title": "Store tap for Nscales norske datasenter",
@@ -17,18 +24,18 @@
       "summary": "Store tap for Nscales norske datasenter &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
-      "title": "NHH-professor skeptisk til datasenter-grep",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcW9oV2F1QllZcGxob1hNRF9IZTBvUmpLcnZVbjYzRTdoejhKU0RVNHVtb19aUXk3NXloTC1IYlNLNmpEOExoemU1ek9vWmhCb29zTmJOWmpSSzh0QndabUNvN1o0US00cENydi0taTRfd09VcUtKQ29NTFQtQ3RFUjVkRy1FSURVOURGb3Z3ckZXbDRFTFpZMzRjbjY4anRHY2lEdG93?oc=5",
-      "source": "NHH",
-      "published_at": "2026-11-09T08:00:00.000Z",
-      "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
-    },
-    {
       "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
       "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
       "source": "digi.no",
       "published_at": "2026-11-30T08:00:00.000Z",
       "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
+    },
+    {
+      "title": "NHH-professor skeptisk til datasenter-grep",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcW9oV2F1QllZcGxob1hNRF9IZTBvUmpLcnZVbjYzRTdoejhKU0RVNHVtb19aUXk3NXloTC1IYlNLNmpEOExoemU1ek9vWmhCb29zTmJOWmpSSzh0QndabUNvN1o0US00cENydi0taTRfd09VcUtKQ29NTFQtQ3RFUjVkRy1FSURVOURGb3Z3ckZXbDRFTFpZMzRjbjY4anRHY2lEdG93?oc=5",
+      "source": "NHH",
+      "published_at": "2026-11-09T08:00:00.000Z",
+      "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
     },
     {
       "title": "Datasenter-nestor: Norske datasentre kan bli liggende for langt fra folk (+)",
@@ -59,13 +66,6 @@
       "summary": "Rødt slakter datasenterforlik: – Bestilling fra datasenterlobbyen &nbsp;&nbsp; Aftenposten"
     },
     {
-      "title": "Flertall på Stortinget for datasenter-forlik",
-      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxNOXpoYThfUHl1UDVNZlBpMlBydzN1Z3JaV1J3QVE3cVl2X2Z2Qm5zWXJFOGN0SmZDVDVHempiSFZsTVBYR2ZaY2d0ZHY5UHJLZXhXMk1adEVrYXlyMk8ycE5veUVqQ2JMLTY1MmRoU0tHZlFiVHR1Wk1BM3BRRkRZclBneEVZc3M?oc=5",
-      "source": "NRK",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "summary": "Flertall på Stortinget for datasenter-forlik &nbsp;&nbsp; NRK"
-    },
-    {
       "title": "Datasenterdrama i regjeringen: Tre statsråder forlot møte etter tvil om habilitet",
       "url": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVG93c2ZzSkVONlBXb0EyMEo3RHNoMlR0TzdEUFVOX3B5RnhMNUFZZ1lyajlUb2JuYXFlTXVmdUNfLTVpZUJfc1hvN010dnRSZHY1Y0oyWVA3LXpwZVVBSXp4cTVJbVNMM0ZrUXcwTzE3UXQ3ZWpndVVQM1A2WS14YUZNX2JCSmluM2NSME9iMXZLS2R1LWpZU3pyalgtclcxM0ltMDA0a1NNRDdTSVNHY3VTaUJ6UVFsbDdYQm9OVE5neWRuWFJFWUhjQnJ1QQ?oc=5",
       "source": "Aftenposten",
@@ -73,18 +73,18 @@
       "summary": "Datasenterdrama i regjeringen: Tre statsråder forlot møte etter tvil om habilitet &nbsp;&nbsp; Aftenposten"
     },
     {
-      "title": "Gi gass til datasenter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16Zl90RnA4c0ZhbTJxY1VmZHF2N281ODNCQk5GUzcxR0NMU0FHSkxVUng4UFczbVVwQXBwbndFcXYtZERTRnVJWVcyQ2MtUnBYT3BqSWlhQ0JKQWkwQjJFaW0wVm1BZkV3eFZZcmc0dw?oc=5",
-      "source": "E24",
-      "published_at": "2026-11-05T08:00:00.000Z",
-      "summary": "Gi gass til datasenter &nbsp;&nbsp; E24"
-    },
-    {
       "title": "Leangen, Strindheim | Planlegger enormt datasenter i bydelen – nekter å avsløre prislappen",
       "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjNOSW9Rb21GcFJQbFQxOHVmcVdRdHZwVFVUSlhha1l5ZEdONFJibjhsSkIxcV9JVU9Bd1FuU0M1dXBMWGlkM3pJZ1V3QTQ2ZFk5a3QtcHE5aVB6NFFNOEpzeS1LNjhKRGhUaXJvdFpHVU4tZWxlaTJzdFRTR0wtYlVqZFRRTGdJbWFxcWJKVk9zcTBHQy00QTk5cDdfc2JyNmc?oc=5",
       "source": "Nidaros",
       "published_at": "2026-11-29T16:03:31.000Z",
       "summary": "Leangen, Strindheim | Planlegger enormt datasenter i bydelen – nekter å avsløre prislappen &nbsp;&nbsp; Nidaros"
+    },
+    {
+      "title": "Gi gass til datasenter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16Zl90RnA4c0ZhbTJxY1VmZHF2N281ODNCQk5GUzcxR0NMU0FHSkxVUng4UFczbVVwQXBwbndFcXYtZERTRnVJWVcyQ2MtUnBYT3BqSWlhQ0JKQWkwQjJFaW0wVm1BZkV3eFZZcmc0dw?oc=5",
+      "source": "E24",
+      "published_at": "2026-11-05T08:00:00.000Z",
+      "summary": "Gi gass til datasenter &nbsp;&nbsp; E24"
     }
   ]
 }
