@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-18T12:49:46.181Z",
+  "updated_at": "2026-12-18T19:46:21.319Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
@@ -27,15 +27,8 @@
       "title": "Gjøvik, Datasenter | Datasenterplanene: – Det tok ett år å finne en passende tomt i Norge",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUhvYUZTWWtlbElMb2VJa1k0STlnWkd3ZWdhSWJzYThnbWxZR0hrem81SGs4eDZXcFJtTUVJMFdGWmRSTE85djAxSUYxeFJhUHNiTF85VkNCT3JWcFk3S0pHZzJvZGJJZXRQeWhrclRWcVNpY09WbzJuVFFCQkVMLWY1TGNyd2dTeUYwVVFNV2dkMkZLQ3ZkTzk2QkZYZ2VJZEdJ?oc=5",
       "source": "Oppland Arbeiderblad",
-      "published_at": "2026-12-10T08:20:42.000Z",
+      "published_at": "2026-12-10T08:00:00.000Z",
       "summary": "Gjøvik, Datasenter | Datasenterplanene: – Det tok ett år å finne en passende tomt i Norge &nbsp;&nbsp; Oppland Arbeiderblad"
-    },
-    {
-      "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
-      "source": "digi.no",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
     },
     {
       "title": "NHH-professor skeptisk til datasenter-grep",
@@ -43,6 +36,13 @@
       "source": "NHH",
       "published_at": "2026-11-09T08:00:00.000Z",
       "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
+    },
+    {
+      "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
+      "source": "digi.no",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
     },
     {
       "title": "Store tap for Nscales norske datasenter",
@@ -80,11 +80,11 @@
       "summary": "Datasenterdrama i regjeringen: Tre statsråder forlot møte etter tvil om habilitet &nbsp;&nbsp; Aftenposten"
     },
     {
-      "title": "Leangen, Strindheim | Planlegger enormt datasenter i bydelen – nekter å avsløre prislappen",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPTjNOSW9Rb21GcFJQbFQxOHVmcVdRdHZwVFVUSlhha1l5ZEdONFJibjhsSkIxcV9JVU9Bd1FuU0M1dXBMWGlkM3pJZ1V3QTQ2ZFk5a3QtcHE5aVB6NFFNOEpzeS1LNjhKRGhUaXJvdFpHVU4tZWxlaTJzdFRTR0wtYlVqZFRRTGdJbWFxcWJKVk9zcTBHQy00QTk5cDdfc2JyNmc?oc=5",
-      "source": "Nidaros",
-      "published_at": "2026-11-29T16:03:31.000Z",
-      "summary": "Leangen, Strindheim | Planlegger enormt datasenter i bydelen – nekter å avsløre prislappen &nbsp;&nbsp; Nidaros"
+      "title": "Gi gass til datasenter",
+      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16Zl90RnA4c0ZhbTJxY1VmZHF2N281ODNCQk5GUzcxR0NMU0FHSkxVUng4UFczbVVwQXBwbndFcXYtZERTRnVJWVcyQ2MtUnBYT3BqSWlhQ0JKQWkwQjJFaW0wVm1BZkV3eFZZcmc0dw?oc=5",
+      "source": "E24",
+      "published_at": "2026-11-05T08:00:00.000Z",
+      "summary": "Gi gass til datasenter &nbsp;&nbsp; E24"
     }
   ]
 }
