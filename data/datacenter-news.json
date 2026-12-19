@@ -1,7 +1,14 @@
 {
-  "updated_at": "2026-12-19T00:30:47.372Z",
+  "updated_at": "2026-12-19T09:15:43.912Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
+    {
+      "title": "Flytende datasenter installeres i Norge",
+      "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZmbTBSMnVmVDRMX090TG5CeUtHQ3BFZHMtUmhHUGtianE3aHhYQzZkNjZmakFIc2hvUUszeDhzbmtaZ0xYSmNnVXN1cU5NSEh4SDV0dlF5YUt5SW9lU1ZfMk05VnZGem1ld0FCN0gzUXN6cFg5b1V6dlQtNjhhbkxTQ3JuT1JJVTR2YktMbFc?oc=5",
+      "source": "Dagens Næringsliv | DN",
+      "published_at": "2026-12-18T22:13:00.000Z",
+      "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; Dagens Næringsliv | DN"
+    },
     {
       "title": "Ny konferanse med fokus på datasenter i Norge: - Samler industrien, investorene og politikerne - Vil gjøre datasentre til en vekstmotor for Norge",
       "url": "https://news.google.com/rss/articles/CBMiwgJBVV95cUxOaENvMFktcFRaemoweWpTVEVFS3VUaTVEZmgtSzZ2cDdJTkx6ZTE4VEZFZVZEQ1VlbG9zMjRfNklSaFkxazgxZzdLRFN0TmhySjF0a1BsTldwbUEtWHVwY0NscEVqNkZ5eEhoU3ppNmV6SU5tY0I1Ujg4X25yZ2RpNmxfbUZiak85UWVvbVViYWpwTzh5T2xNQkU3dnJrakVxT1BpbVV3WjhQMy1kdV9DQXFEZ0tBMzNicW1aTDhoS0RsS3BhMUdEOURIamp3ZlVjcUowY3lJLVZ6SFdWcWp3RTJ4YnUzRXdZaVc3cVV0VmQ1ZlVIZ1JOZUN2c21tUUdTY2ZuX0pJUHE3X2w3UV9YZ3NGRXNpYXpNdVRiRXhTRWNjYWV4dzV6ZTBXNWNkVW53bk8za1Q0eWhfc3hxZ1lybWtn?oc=5",
@@ -31,13 +38,6 @@
       "summary": "Gjøvik, Datasenter | Datasenterplanene: – Det tok ett år å finne en passende tomt i Norge &nbsp;&nbsp; Oppland Arbeiderblad"
     },
     {
-      "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
-      "source": "digi.no",
-      "published_at": "2026-11-30T08:00:00.000Z",
-      "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
-    },
-    {
       "title": "Debatt, Datasenter | Tech-selskapene må følge norsk lov",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE8wT1hQd3FNbnpMX2NZRW1zYjdlTnVXdzBwRWVRTXlGeUVGanU3bTZQd1NxODgxUEhtVUdFQ3RnTk56aWREcDBIRUpRQkNHQk5jY2RMbTYtamlpTTNxbDM5UjQtZTA4bkgtNWJkeWU1eU5rY1ZR?oc=5",
       "source": "Sarpsborg Arbeiderblad",
@@ -45,18 +45,18 @@
       "summary": "Debatt, Datasenter | Tech-selskapene må følge norsk lov &nbsp;&nbsp; Sarpsborg Arbeiderblad"
     },
     {
+      "title": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcHFXYzFSRkRKMTVhV1A1Z0NFUURzbW1jTVN6QWdSUU5ZMS1wWWU1Q3E5ZU41UGZQZmI2ZHlCcm1DUHVBaGVmSWIwd0V2NV9RblpWNXhuZXprem0tcEIzWW4zTTgxaU9vN1VwQW1TUzFZVmxELXBGcGotZ19rUGpKcjdueDAwX2M5ZWs4TjNfTGQzV3ZzYjRhYUlWZjcxV3BZT1NGMTZSMWtWSWtVZ1lYV1p5eXVHZw?oc=5",
+      "source": "digi.no",
+      "published_at": "2026-11-30T08:00:00.000Z",
+      "summary": "(+) Nkom-rapport: Nær halvparten av datasenter-strømmen gikk til kryptoutvinning &nbsp;&nbsp; digi.no"
+    },
+    {
       "title": "NHH-professor skeptisk til datasenter-grep",
       "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQcW9oV2F1QllZcGxob1hNRF9IZTBvUmpLcnZVbjYzRTdoejhKU0RVNHVtb19aUXk3NXloTC1IYlNLNmpEOExoemU1ek9vWmhCb29zTmJOWmpSSzh0QndabUNvN1o0US00cENydi0taTRfd09VcUtKQ29NTFQtQ3RFUjVkRy1FSURVOURGb3Z3ckZXbDRFTFpZMzRjbjY4anRHY2lEdG93?oc=5",
       "source": "NHH",
       "published_at": "2026-11-09T08:00:00.000Z",
       "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
-    },
-    {
-      "title": "Store tap for Nscales norske datasenter",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzBqN0VWUFdncjVDZDVwUE44RDVYTnp2T3hmYWlLTk9sNk9teXNTOHFNZ0JTU2RwdGFsa195SkQyVTg0TTVpVmlSa3pCdGFhcmEwQVdKdzJuZFJnenlzVFRTaHdBclNWLWJXejcwS0l6TzVhYUU1bWxNRy1qS0hWWGUyZ1VMNkpnWk1z?oc=5",
-      "source": "Dagens Næringsliv | DN",
-      "published_at": "2026-11-18T08:00:00.000Z",
-      "summary": "Store tap for Nscales norske datasenter &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
       "title": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte",
