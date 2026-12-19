@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T19:07:22.197Z",
+  "updated_at": "2026-12-19T23:53:02.072Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
       "title": "Flytende datasenter installeres i Norge",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZmbTBSMnVmVDRMX090TG5CeUtHQ3BFZHMtUmhHUGtianE3aHhYQzZkNjZmakFIc2hvUUszeDhzbmtaZ0xYSmNnVXN1cU5NSEh4SDV0dlF5YUt5SW9lU1ZfMk05VnZGem1ld0FCN0gzUXN6cFg5b1V6dlQtNjhhbkxTQ3JuT1JJVTR2YktMbFc?oc=5",
       "source": "Dagens Næringsliv | DN",
-      "published_at": "2026-12-19T06:13:00.000Z",
+      "published_at": "2026-12-18T22:13:00.000Z",
       "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
@@ -22,6 +22,13 @@
       "source": "NHH",
       "published_at": "2026-11-09T08:00:00.000Z",
       "summary": "NHH-professor skeptisk til datasenter-grep &nbsp;&nbsp; NHH"
+    },
+    {
+      "title": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDZlX0t6Vk53WDNKZ0wzcGdmSVl1V0M3dUk2YjNnakV0V21FRFFjd1NOVGg4YUxvWjBXRWl1elNoem9ZTTRzbExNQVZpQlhDZk1wZndTVjB5T2NJYWp0YnJocWsybkJtNDhfVUhxbnNBd1NLbUdsajhCWDFpYi1VUVAzMTFMcHltaUhfWDkwemZkZ0FQLU9CU2NWSHBZRGVIWFE2WG9IRllqQkZrdk93NlZWcjk3VGpDUGZDYWYyYVJhM0E?oc=5",
+      "source": "innherred.no",
+      "published_at": "2026-12-03T08:00:00.000Z",
+      "summary": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft &nbsp;&nbsp; innherred.no"
     },
     {
       "title": "Vil dra i datasenter-bremsen",
@@ -78,13 +85,6 @@
       "source": "Nationen",
       "published_at": "2026-12-06T08:00:00.000Z",
       "summary": "Datasenter-forliket er en start &nbsp;&nbsp; Nationen"
-    },
-    {
-      "title": "Datasenter-sjef reagerer på byggestans: «Svekker Norges omdømme»",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZTJOQzF3d1Ziay00cWRUbThJd09yb0NRMFBUZlRrOC1hdGkxNUJpeE1FSDIzLVo1RmRiRHVXbTh0WmdVZkp4LWd5S1lYUXEtMXB1a1dKSzF4aE5BY3dsblVvY2E2QnpIMXdPRXc3WEt0Y3ZiUU5CMzF1TDNwN0taSndHMnQ2OGpRS0dHX1pEWVlUTW14UUJndWxDSEd0blFw?oc=5",
-      "source": "E24",
-      "published_at": "2026-11-10T08:00:00.000Z",
-      "summary": "Datasenter-sjef reagerer på byggestans: «Svekker Norges omdømme» &nbsp;&nbsp; E24"
     }
   ]
 }
