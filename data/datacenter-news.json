@@ -1,12 +1,12 @@
 {
-  "updated_at": "2026-12-19T15:02:37.060Z",
+  "updated_at": "2026-12-19T19:07:22.197Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
       "title": "Flytende datasenter installeres i Norge",
       "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORkZmbTBSMnVmVDRMX090TG5CeUtHQ3BFZHMtUmhHUGtianE3aHhYQzZkNjZmakFIc2hvUUszeDhzbmtaZ0xYSmNnVXN1cU5NSEh4SDV0dlF5YUt5SW9lU1ZfMk05VnZGem1ld0FCN0gzUXN6cFg5b1V6dlQtNjhhbkxTQ3JuT1JJVTR2YktMbFc?oc=5",
       "source": "Dagens Næringsliv | DN",
-      "published_at": "2026-12-18T22:13:00.000Z",
+      "published_at": "2026-12-19T06:13:00.000Z",
       "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
@@ -29,13 +29,6 @@
       "source": "Miljøpartiet De Grønne - MDG",
       "published_at": "2026-11-06T08:00:00.000Z",
       "summary": "MDG"
-    },
-    {
-      "title": "Flertall på Stortinget for datasenter-forlik",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG5uX2tQb2IxeGtLdHlZckNKUDFzRFNnSDNZMmFWU0pUeVFTM3Jfd0wyTEVhQ196S0dZYjRuaXdfVnplVlRQYjRYeS1ReUZCT1FmVEVxcTRWMzkxTXNiLXJMUkk1OHQteHREUEZuWmsyaGVPWmZiMWlkLUVqQnBndi1OSUoyZUhxWDNwNDhHZGstT3dBWm5Ibg?oc=5",
-      "source": "Nettavisen",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "summary": "Flertall på Stortinget for datasenter-forlik &nbsp;&nbsp; Nettavisen"
     },
     {
       "title": "Pressekonferanse om datasenter og kraft",
@@ -73,18 +66,25 @@
       "summary": "Norsk datasenter-eier i Nvidia-bråk (+) &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
+      "title": "Slår alarm om datasenter-boom",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQY25qdzdPaS1WWklKRDFsRThNQURwNkRxc1hBcEVGYWhjTk5nYkdRN2plTjg4enpjZmFvbWpock10REJTZU1qLTFlT3VhSjlLSzRaaE9kaTk0T2FmTzVsMmtPYjBmeU5RUTg0VUozbHhocW91NnFMWW1pZ3U4MnV0RzlnT2pfVWY2ZGlhc1ZBOXBzSkFETWpmUmtoU1llemdhVGZHU1ZVNmw2S3U2NjFVZ2g0by15c193eFg2RUkzZ1ZpeW8?oc=5",
+      "source": "Nettavisen",
+      "published_at": "2026-11-12T08:00:00.000Z",
+      "summary": "Slår alarm om datasenter-boom &nbsp;&nbsp; Nettavisen"
+    },
+    {
+      "title": "Datasenter-forliket er en start",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPOUJfLUQ5MDFnY2ZpNGVWcUpsV0YydWNlS09iZGE1Mmc3OWZNVFU0Q0kyUHd3dGpzZEpfR3JtWFBGTGlJMDltQWxiX2RfbWx2NTRIR0EwTzRwX3BTUTcyTjRxcEZvc29SdzlqZE8zR1c2cEl1Tk9FY3lTRy1JcnotaUk1RFNDTkV6R2Faam1GNTF5ZnBoN2VKdkFsMk5GYXRQ?oc=5",
+      "source": "Nationen",
+      "published_at": "2026-12-06T08:00:00.000Z",
+      "summary": "Datasenter-forliket er en start &nbsp;&nbsp; Nationen"
+    },
+    {
       "title": "Datasenter-sjef reagerer på byggestans: «Svekker Norges omdømme»",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQZTJOQzF3d1Ziay00cWRUbThJd09yb0NRMFBUZlRrOC1hdGkxNUJpeE1FSDIzLVo1RmRiRHVXbTh0WmdVZkp4LWd5S1lYUXEtMXB1a1dKSzF4aE5BY3dsblVvY2E2QnpIMXdPRXc3WEt0Y3ZiUU5CMzF1TDNwN0taSndHMnQ2OGpRS0dHX1pEWVlUTW14UUJndWxDSEd0blFw?oc=5",
       "source": "E24",
       "published_at": "2026-11-10T08:00:00.000Z",
       "summary": "Datasenter-sjef reagerer på byggestans: «Svekker Norges omdømme» &nbsp;&nbsp; E24"
-    },
-    {
-      "title": "Datasenter i Norge: Dette står på spill - Oppdatert",
-      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQZ1VGWjZ6Yjd0c0tXemhDRTNvU1lmMG1peWVBRHBua1ZrSlJIVExLNlpCaDYwX3NpOUp1S2lieUMxblo2TVFDZzRsNERrUmpibUx2Wk5hQWJuaXlmNnpxSTFtTmFUZmxtYlR4cHdwX0Iwa0tmMVotQkNEQktsb1U1N3lOTQ?oc=5",
-      "source": "NRK Radio",
-      "published_at": "2026-11-16T08:00:00.000Z",
-      "summary": "Oppdatert &nbsp;&nbsp; NRK Radio"
     }
   ]
 }
