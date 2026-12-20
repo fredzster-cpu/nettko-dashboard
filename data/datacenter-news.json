@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-20T05:04:32.581Z",
+  "updated_at": "2026-12-20T12:21:14.696Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
@@ -8,6 +8,13 @@
       "source": "Dagens Næringsliv | DN",
       "published_at": "2026-12-18T22:13:00.000Z",
       "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; Dagens Næringsliv | DN"
+    },
+    {
+      "title": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnJCckl6RWh3VmNDMlR3XzlYTC0yNVlJSHljSldjT19DQXZKb2J4aW1XdlN4eGsxMUpBdlhBUEFuQTZIaTBqTEVGSWZxZnJ5aHpCbUpOazV0YjZNNGdPUThCNXd6SWktQmZMWW9wRW10MmtJRHh3Znh3RVlFUHo0c2RMU2pwWXFxRGxXZGplNE9kempiM05NbG1hUzg?oc=5",
+      "source": "NRK",
+      "published_at": "2026-12-19T16:22:06.000Z",
+      "summary": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040 &nbsp;&nbsp; NRK"
     },
     {
       "title": "Ny konferanse med fokus på datasenter i Norge: - Samler industrien, investorene og politikerne - Vil gjøre datasentre til en vekstmotor for Norge",
@@ -45,13 +52,6 @@
       "summary": "Pressekonferanse om datasenter og kraft &nbsp;&nbsp; Regjeringen.no"
     },
     {
-      "title": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTm8yZUVaVGQ0Q0RhR3Z5cGk4ckZDNHRfVktYOXludVJvQ1VpRjdvTTdaTkZwNTFua3otT1JkcERKS3o1VXhzZXBnN0V0NXBOTndtU3cwMnlHaTN5VTByWXkwb3hGRDFlZ2RYNm4xNjBraWZSeHJkemRnaGZfLWE3M2RtVGg1aU1qX1YyYU1lZjVfam5PS0ZBZWUtWjFEOXpzRlE5eDlzQmNQNEdlYS1xVVpkT3FlUDVNbEE?oc=5",
-      "source": "NRK",
-      "published_at": "2026-12-04T08:00:00.000Z",
-      "summary": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte &nbsp;&nbsp; NRK"
-    },
-    {
       "title": "Store tap for Nscales norske datasenter",
       "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQTzBqN0VWUFdncjVDZDVwUE44RDVYTnp2T3hmYWlLTk9sNk9teXNTOHFNZ0JTU2RwdGFsa195SkQyVTg0TTVpVmlSa3pCdGFhcmEwQVdKdzJuZFJnenlzVFRTaHdBclNWLWJXejcwS0l6TzVhYUU1bWxNRy1qS0hWWGUyZ1VMNkpnWk1z?oc=5",
       "source": "Dagens Næringsliv | DN",
@@ -59,11 +59,11 @@
       "summary": "Store tap for Nscales norske datasenter &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
-      "title": "Gi gass til datasenter",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE16Zl90RnA4c0ZhbTJxY1VmZHF2N281ODNCQk5GUzcxR0NMU0FHSkxVUng4UFczbVVwQXBwbndFcXYtZERTRnVJWVcyQ2MtUnBYT3BqSWlhQ0JKQWkwQjJFaW0wVm1BZkV3eFZZcmc0dw?oc=5",
-      "source": "E24",
-      "published_at": "2026-11-05T08:00:00.000Z",
-      "summary": "Gi gass til datasenter &nbsp;&nbsp; E24"
+      "title": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTm8yZUVaVGQ0Q0RhR3Z5cGk4ckZDNHRfVktYOXludVJvQ1VpRjdvTTdaTkZwNTFua3otT1JkcERKS3o1VXhzZXBnN0V0NXBOTndtU3cwMnlHaTN5VTByWXkwb3hGRDFlZ2RYNm4xNjBraWZSeHJkemRnaGZfLWE3M2RtVGg1aU1qX1YyYU1lZjVfam5PS0ZBZWUtWjFEOXpzRlE5eDlzQmNQNEdlYS1xVVpkT3FlUDVNbEE?oc=5",
+      "source": "NRK",
+      "published_at": "2026-12-04T08:00:00.000Z",
+      "summary": "Datasenter-forvirring: Derfor spriker tallene stort på antall ansatte &nbsp;&nbsp; NRK"
     },
     {
       "title": "Norsk datasenter-eier i Nvidia-bråk (+)",
