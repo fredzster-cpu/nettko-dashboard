@@ -1,20 +1,20 @@
 {
-  "updated_at": "2026-12-23T10:05:57.133Z",
+  "updated_at": "2026-12-23T19:00:47.037Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
-    {
-      "title": "Flytende datasenter installeres i Norge",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNSdWNRNTFJVC1IYUlzVTBNaW9FQ0xLd3F3UGpjS0Iwend2QmcyT2FRTncydXdfSnNwV2c0UEY0YWp1QTcxRjRwSkFaYmZ0YmNOUkEweHAtdXI5YjcxVlZQT2hCR3JFZ3ZiVXh1ZjN3bGVQRDBsdGNkcjdSak4tUzZaTU4?oc=5",
-      "source": "digi.no",
-      "published_at": "2026-12-19T08:02:11.000Z",
-      "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; digi.no"
-    },
     {
       "title": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040",
       "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPdnJCckl6RWh3VmNDMlR3XzlYTC0yNVlJSHljSldjT19DQXZKb2J4aW1XdlN4eGsxMUpBdlhBUEFuQTZIaTBqTEVGSWZxZnJ5aHpCbUpOazV0YjZNNGdPUThCNXd6SWktQmZMWW9wRW10MmtJRHh3Znh3RVlFUHo0c2RMU2pwWXFxRGxXZGplNE9kempiM05NbG1hUzg?oc=5",
       "source": "NRK",
       "published_at": "2026-12-19T16:22:06.000Z",
       "summary": "Ønsker å bygge giga-datasenter – får ikke strøm før etter 2040 &nbsp;&nbsp; NRK"
+    },
+    {
+      "title": "Flytende datasenter installeres i Norge",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNajNSdWNRNTFJVC1IYUlzVTBNaW9FQ0xLd3F3UGpjS0Iwend2QmcyT2FRTncydXdfSnNwV2c0UEY0YWp1QTcxRjRwSkFaYmZ0YmNOUkEweHAtdXI5YjcxVlZQT2hCR3JFZ3ZiVXh1ZjN3bGVQRDBsdGNkcjdSak4tUzZaTU4?oc=5",
+      "source": "digi.no",
+      "published_at": "2026-12-19T12:33:41.000Z",
+      "summary": "Flytende datasenter installeres i Norge &nbsp;&nbsp; digi.no"
     },
     {
       "title": "Ny konferanse med fokus på datasenter i Norge: - Samler industrien, investorene og politikerne - Vil gjøre datasentre til en vekstmotor for Norge",
