@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-25T18:44:20.041Z",
+  "updated_at": "2026-12-26T01:12:34.081Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
@@ -36,13 +36,6 @@
       "source": "Nye Troms",
       "published_at": "2026-12-13T08:00:00.000Z",
       "summary": "Datasenter, Regjeringen | Datasentre: Sjekk denne kravlista regjeringen har fått &nbsp;&nbsp; Nye Troms"
-    },
-    {
-      "title": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft",
-      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNWDZlX0t6Vk53WDNKZ0wzcGdmSVl1V0M3dUk2YjNnakV0V21FRFFjd1NOVGg4YUxvWjBXRWl1elNoem9ZTTRzbExNQVZpQlhDZk1wZndTVjB5T2NJYWp0YnJocWsybkJtNDhfVUhxbnNBd1NLbUdsajhCWDFpYi1VUVAzMTFMcHltaUhfWDkwemZkZ0FQLU9CU2NWSHBZRGVIWFE2WG9IRllqQkZrdk93NlZWcjk3VGpDUGZDYWYyYVJhM0E?oc=5",
-      "source": "innherred.no",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "summary": "Skal bygge gigantisk datasenter i Trøndelag: – Har vært altfor lett å få kraft &nbsp;&nbsp; innherred.no"
     },
     {
       "title": "Store tap for Nscales norske datasenter",
@@ -85,6 +78,13 @@
       "source": "Nationen",
       "published_at": "2026-12-06T08:00:00.000Z",
       "summary": "Datasenter-forliket er en start &nbsp;&nbsp; Nationen"
+    },
+    {
+      "title": "Peker mot Melkøya og datasenter for forventet firedoblet strømpris i nord",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmJBYWFoWlJaUlVmQzc4Zk5fYjVnMncxbXJneDNSZjMyb1ZzbHZUVTlYTEtjZG5QMm9uc0ZtSDNMcDNMZnpUTW9DNEljbFBuRGlFN1pkXzhGTC1iUXA3WE5fbXZCY1RBankteGY1N3VwdW0yR0xsSDIwOWFsQWtKbGdERDZkQ2djempieFhFX0FUSkcxa1dmaVNJakZ4cGZnem5EUEtMbTdOQWNGSmI0eXhqdnVvRFM0VkhFMlVjbjJkc2ZJRlRmcA?oc=5",
+      "source": "altaposten.no",
+      "published_at": "2026-11-14T08:00:00.000Z",
+      "summary": "Peker mot Melkøya og datasenter for forventet firedoblet strømpris i nord &nbsp;&nbsp; altaposten.no"
     }
   ]
 }
