@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-26T10:03:51.443Z",
+  "updated_at": "2026-12-26T17:40:57.514Z",
   "query": "(datasenter OR \"data center\") Norge",
   "articles": [
     {
@@ -59,13 +59,6 @@
       "summary": "Norsk datasenter-eier i Nvidia-bråk (+) &nbsp;&nbsp; Dagens Næringsliv | DN"
     },
     {
-      "title": "Flertall på Stortinget for datasenter-forlik",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMG5uX2tQb2IxeGtLdHlZckNKUDFzRFNnSDNZMmFWU0pUeVFTM3Jfd0wyTEVhQ196S0dZYjRuaXdfVnplVlRQYjRYeS1ReUZCT1FmVEVxcTRWMzkxTXNiLXJMUkk1OHQteHREUEZuWmsyaGVPWmZiMWlkLUVqQnBndi1OSUoyZUhxWDNwNDhHZGstT3dBWm5Ibg?oc=5",
-      "source": "Nettavisen",
-      "published_at": "2026-12-03T08:00:00.000Z",
-      "summary": "Flertall på Stortinget for datasenter-forlik &nbsp;&nbsp; Nettavisen"
-    },
-    {
       "title": "Gjøvik, Datasenter | Datasenterplanene: – Det tok ett år å finne en passende tomt i Norge",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNZUhvYUZTWWtlbElMb2VJa1k0STlnWkd3ZWdhSWJzYThnbWxZR0hrem81SGs4eDZXcFJtTUVJMFdGWmRSTE85djAxSUYxeFJhUHNiTF85VkNCT3JWcFk3S0pHZzJvZGJJZXRQeWhrclRWcVNpY09WbzJuVFFCQkVMLWY1TGNyd2dTeUYwVVFNV2dkMkZLQ3ZkTzk2QkZYZ2VJZEdJ?oc=5",
       "source": "Oppland Arbeiderblad",
@@ -78,6 +71,13 @@
       "source": "Nationen",
       "published_at": "2026-12-06T08:00:00.000Z",
       "summary": "Datasenter-forliket er en start &nbsp;&nbsp; Nationen"
+    },
+    {
+      "title": "Peker mot Melkøya og datasenter for forventet firedoblet strømpris i nord",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNdmJBYWFoWlJaUlVmQzc4Zk5fYjVnMncxbXJneDNSZjMyb1ZzbHZUVTlYTEtjZG5QMm9uc0ZtSDNMcDNMZnpUTW9DNEljbFBuRGlFN1pkXzhGTC1iUXA3WE5fbXZCY1RBankteGY1N3VwdW0yR0xsSDIwOWFsQWtKbGdERDZkQ2djempieFhFX0FUSkcxa1dmaVNJakZ4cGZnem5EUEtMbTdOQWNGSmI0eXhqdnVvRFM0VkhFMlVjbjJkc2ZJRlRmcA?oc=5",
+      "source": "altaposten.no",
+      "published_at": "2026-11-14T08:00:00.000Z",
+      "summary": "Peker mot Melkøya og datasenter for forventet firedoblet strømpris i nord &nbsp;&nbsp; altaposten.no"
     },
     {
       "title": "Debatt, Datasenter | Tech-selskapene må følge norsk lov",
